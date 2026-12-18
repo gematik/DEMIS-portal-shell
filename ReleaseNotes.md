@@ -2,6 +2,10 @@
 
 # Release portal-shell
 
+## Release 1.8.8
+- Updated @gematik/demis-portal-theme-library to 1.3.2
+- Updated minor/patch versions of dependencies
+
 ## Release 1.8.7
 - Updated minor/patch versions of dependencies
 - Removed legacy code
